@@ -5,3 +5,5 @@
 * ProxMox
 * Docker
 * Portainer
+* ioBroker
+* NGINX
