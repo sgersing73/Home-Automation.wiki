@@ -1,5 +1,5 @@
 # Hardware
-> HP 620
+* [HP T630 Thin Client](https://support.hp.com/de-de/document/c05350881)
 
 # Software
 * ProxMox
