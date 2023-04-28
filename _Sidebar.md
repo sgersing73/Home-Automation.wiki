@@ -2,8 +2,8 @@
 * [HP T630 Thin Client](https://support.hp.com/de-de/document/c05350881)
 
 # Software
-* ProxMox
-* Docker
-* Portainer
+* [ProxMox] (https://www.proxmox.com/de/)
+* [Docker] (https://www.docker.com/)
+* [Portainer] (https://www.portainer.io/)
 * ioBroker
 * NGINX
