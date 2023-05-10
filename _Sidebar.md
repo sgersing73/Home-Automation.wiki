@@ -9,5 +9,8 @@
 * * [nginx](https://www.nginx.com/)
 
 # Powerstation
-> Scripts
+> Software
 > * [Epever_ModbusToMqtt.py](https://github.com/sgersing73/Home-Automation/blob/main/Powerstation/Scripts/Epever_ModbusToMqtt.py)
+
+> Hardware
+> 
