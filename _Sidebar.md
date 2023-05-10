@@ -14,4 +14,4 @@
 
 > Hardware
 > * [EPEVER MPPT Laderegler 30A Tracer3210AN charge controller](https://www.epever.com/product/tracer-an-10-40a-mppt-charge-controller/)
-> > > [Manual](https://www.epever.com/wp-content/uploads/2021/05/Tracer-AN-Manual-EN-V2.6.pdf)
+> > * [Manual](https://www.epever.com/wp-content/uploads/2021/05/Tracer-AN-Manual-EN-V2.6.pdf)
