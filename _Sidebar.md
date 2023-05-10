@@ -13,4 +13,4 @@
 > * [Epever_ModbusToMqtt.py](https://github.com/sgersing73/Home-Automation/blob/main/Powerstation/Scripts/Epever_ModbusToMqtt.py)
 
 > Hardware
-> 
+> * [EPEVER MPPT Laderegler 30A Tracer3210AN charge controller](https://www.epever.com/product/tracer-an-10-40a-mppt-charge-controller/)
